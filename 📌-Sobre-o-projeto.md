@@ -1,5 +1,3 @@
-# 📌 Sobre o Projeto
-
 ## 🌱 Visão Geral
 
 O **SGA — Sistema de Gestão de Ambientes** é um projeto desenvolvido com o objetivo de utilizar a tecnologia para apoiar a **gestão, organização, monitoramento e análise de informações relacionadas a ambientes**.
